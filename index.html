@@ -348,6 +348,11 @@
   .form-textarea { resize: vertical; min-height: 100px; }
   .form-submit { background: var(--accent); color: var(--bg); border: none; border-radius: 6px; font-family: var(--mono); font-size: 13px; font-weight: 500; padding: 12px 24px; cursor: pointer; transition: opacity 0.2s; align-self: flex-start; }
   .form-submit:hover { opacity: 0.85; }
+  .grid-node { display: inline-flex; flex-direction: column; align-items: center; gap: 6px; margin: 8px; }
+  .node-circle { width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-family: var(--mono); font-size: 11px; font-weight: 600; border: 2px solid var(--border); cursor: pointer; transition: all 0.2s; }
+  .node-circle:hover { transform: scale(1.05); }
+  .node-label { font-family: var(--mono); font-size: 11px; color: var(--muted); text-align: center; }
+  .node-battery { font-family: var(--mono); font-size: 10px; color: var(--muted); }
   footer { border-top: 1px solid var(--border); padding: 2rem 2.5rem; text-align: center; font-family: var(--mono); font-size: 12px; color: var(--dim); }
   footer span { color: var(--accent); }
   @media (max-width: 768px) {
@@ -398,13 +403,13 @@
         <a href="https://github.com/Onaleronamathe-txt" class="btn-outline">🐙 GitHub</a>
         <a href="https://www.linkedin.com/in/onalerona-mathe-403004323" target="_blank" class="btn-outline">🔗 LinkedIn</a>
       </div>
-      <div class="stats-row"><div class="stat"><div class="stat-num">1+</div><div class="stat-label">Major Project</div></div><div class="stat"><div class="stat-num">10+</div><div class="stat-label">Technologies</div></div><div class="stat"><div class="stat-num">∞</div><div class="stat-label">Coffee</div></div></div>
+      <div class="stats-row"><div class="stat"><div class="stat-num">2+</div><div class="stat-label">Major Projects</div></div><div class="stat"><div class="stat-num">12+</div><div class="stat-label">Technologies</div></div><div class="stat"><div class="stat-num">∞</div><div class="stat-label">Coffee</div></div></div>
     </div>
     <div>
       <div class="profile-pic-section">
-        <img src="https://res.cloudinary.com/dmhsvtgva/image/upload/v1781356151/profilePic_nt9w7r.png" alt="Profile" class="profile-img" onerror="this.src='https://ui-avatars.com/api/?name=Onalerona+Mathe&background=00d4aa&color=0a0e14&rounded=true&size=180'">
+        <img src="https://res.cloudinary.com/dmhsvtgva/image/upload/c_fill,w_180,h_180/v1781356151/profilePic_nt9w7r.png" alt="Profile" class="profile-img" onerror="this.style.background='var(--bg3)';this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22180%22 height=%22180%22 fill=%22%2300d4aa%22 viewBox=%220 0 24 24%22%3E%3Cpath d=%22M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2m0 3c1.66 0 3 1.34 3 3s-1.34 3-3 3-3-1.34-3-3 1.34-3 3-3m0 14.2c-2.5 0-4.71-1.28-6-3.22.03-1.99 4-3.08 6-3.08 1.99 0 5.97 1.09 6 3.08-1.29 1.94-3.5 3.22-6 3.22z%22/%3E%3C/svg%3E'">
       </div>
-      <div class="terminal-card"><div class="terminal-header"><span class="dot dot-r"></span><span class="dot dot-y"></span><span class="dot dot-g"></span><span class="terminal-filename">developer_profile.java</span></div><div class="terminal-body"><div><span class="t-comment">// Onalerona Mathe</span></div><div><span class="t-comment">// Full Stack Developer</span></div><br/><div><span class="t-key">public class</span> <span class="t-val">Developer</span> <span class="t-brace">{</span></div><br/><div>&nbsp;&nbsp;<span class="t-key">String</span> name = <span class="t-string">"Onalerona Mathe"</span>;</div><div>&nbsp;&nbsp;<span class="t-key">String</span> role = <span class="t-string">"Full Stack Dev"</span>;</div><div>&nbsp;&nbsp;<span class="t-key">String</span> location = <span class="t-string">"South Africa"</span>;</div><div>&nbsp;&nbsp;<span class="t-key">boolean</span> openToWork = <span class="t-val">true</span>;</div><br/><div>&nbsp;&nbsp;<span class="t-key">String[]</span> stack = <span class="t-brace">{</span></div><div>&nbsp;&nbsp;&nbsp;&nbsp;<span class="t-string">"Java"</span>, <span class="t-string">"Spring Boot"</span>,</div><div>&nbsp;&nbsp;&nbsp;&nbsp;<span class="t-string">"React"</span>, <span class="t-string">"MongoDB"</span>,</div><div>&nbsp;&nbsp;&nbsp;&nbsp;<span class="t-string">"Docker"</span>, <span class="t-string">"REST APIs"</span></div><div>&nbsp;&nbsp;<span class="t-brace">}</span>;</div><br/><div><span class="t-brace">}</span></div><br/><div><span class="t-prompt">$</span> <span class="t-cmd">./run.sh</span> <span class="t-comment">→ READY</span> <span class="t-cursor"></span></div></div></div>
+      <div class="terminal-card"><div class="terminal-header"><span class="dot dot-r"></span><span class="dot dot-y"></span><span class="dot dot-g"></span><span class="terminal-filename">developer_profile.java</span></div><div class="terminal-body"><div><span class="t-comment">// Onalerona Mathe</span></div><div><span class="t-comment">// Full Stack Developer</span></div><br/><div><span class="t-key">public class</span> <span class="t-val">Developer</span> <span class="t-brace">{</span></div><br/><div>&nbsp;&nbsp;<span class="t-key">String</span> name = <span class="t-string">"Onalerona Mathe"</span>;</div><div>&nbsp;&nbsp;<span class="t-key">String</span> role = <span class="t-string">"Full Stack Dev"</span>;</div><div>&nbsp;&nbsp;<span class="t-key">String</span> location = <span class="t-string">"South Africa"</span>;</div><div>&nbsp;&nbsp;<span class="t-key">boolean</span> openToWork = <span class="t-val">true</span>;</div><br/><div>&nbsp;&nbsp;<span class="t-key">String[]</span> stack = <span class="t-brace">{</span></div><div>&nbsp;&nbsp;&nbsp;&nbsp;<span class="t-string">"Java"</span>, <span class="t-string">"Spring Boot"</span>,</div><div>&nbsp;&nbsp;&nbsp;&nbsp;<span class="t-string">"React"</span>, <span class="t-string">"Python"</span>,</div><div>&nbsp;&nbsp;&nbsp;&nbsp;<span class="t-string">"FastAPI"</span>, <span class="t-string">"REST APIs"</span></div><div>&nbsp;&nbsp;<span class="t-brace">}</span>;</div><br/><div><span class="t-brace">}</span></div><br/><div><span class="t-prompt">$</span> <span class="t-cmd">./run.sh</span> <span class="t-comment">→ READY</span> <span class="t-cursor"></span></div></div></div>
     </div>
   </div>
 </section>
@@ -414,8 +419,8 @@
   <p class="section-label">// 01 — about.md</p>
   <h2><span class="hash">#</span>About Me</h2>
   <div class="about-grid">
-    <div class="about-text"><p>I'm <strong>Onalerona Mathe</strong>, a Full Stack Developer based in South Africa, currently completing my studies and building production-ready software.</p><p>Backend: <strong>Java + Spring Boot</strong> — clean architecture, REST APIs. Frontend: <strong>React</strong> for fast interfaces.</p><p>Building <strong>Study Hub</strong> — full-stack student Q&amp;A + grade tracker with Spring Boot, MongoDB, React, Docker.</p><p>Actively looking for my first professional role to contribute, learn, and write code that matters.</p></div>
-    <div><div class="terminal-card"><div class="terminal-header"><span class="dot dot-r"></span><span class="dot dot-y"></span><span class="dot dot-g"></span><span class="terminal-filename">whoami.log</span></div><div class="terminal-body"><table class="info-table"><tr><td>NAME</td><td>Onalerona Mathe</td></tr><tr><td>ROLE</td><td>Full Stack Developer</td></tr><tr><td>LOCATION</td><td>South Africa</td></tr><tr><td>FOCUS</td><td>Java / Spring Boot</td></tr><tr><td>STATUS</td><td style="color:var(--accent)">▶ OPEN_TO_HIRE</td></tr><tr><td>LINKEDIN</td><td><a href="https://www.linkedin.com/in/onalerona-mathe-403004323" target="_blank" style="color:var(--accent2);text-decoration:none">onalerona-mathe</a></td></tr></table></div></div></div>
+    <div class="about-text"><p>I'm <strong>Onalerona Mathe</strong>, a Full Stack Developer based in South Africa, currently completing my studies and building production-ready software.</p><p>Backend: <strong>Java + Spring Boot</strong> and <strong>Python + FastAPI</strong> — clean architecture, REST APIs. Frontend: <strong>React</strong> for fast interfaces.</p><p>Building <strong>Study Hub</strong> — full-stack student Q&amp;A + grade tracker with Spring Boot, MongoDB, React, Docker. Also developing <strong>Off Grid Mesh Optimizer</strong> — a smart grid simulation system for solar-powered communities.</p><p>Actively looking for my first professional role to contribute, learn, and write code that matters.</p></div>
+    <div><div class="terminal-card"><div class="terminal-header"><span class="dot dot-r"></span><span class="dot dot-y"></span><span class="dot dot-g"></span><span class="terminal-filename">whoami.log</span></div><div class="terminal-body"><table class="info-table"><tr><td>NAME</td><td>Onalerona Mathe</td></tr><tr><td>ROLE</td><td>Full Stack Developer</td></tr><tr><td>LOCATION</td><td>South Africa</td></tr><tr><td>FOCUS</td><td>Java / Spring Boot / Python</td></tr><tr><td>STATUS</td><td style="color:var(--accent)">▶ OPEN_TO_HIRE</td></tr><tr><td>LINKEDIN</td><td><a href="https://www.linkedin.com/in/onalerona-mathe-403004323" target="_blank" style="color:var(--accent2);text-decoration:none">onalerona-mathe</a></td></tr></table></div></div></div>
   </div>
 </section>
 <div class="divider"></div>
@@ -423,18 +428,28 @@
 <section id="skills">
   <p class="section-label">// 02 — skills.json</p>
   <h2><span class="hash">#</span>Technical Skills</h2>
-  <div class="skills-grid"><div class="skill-card"><div class="skill-card-title">☕ Backend</div><div class="skill-tags"><span class="tag accent">Java</span><span class="tag accent">Spring Boot</span><span class="tag">Spring MVC</span><span class="tag">REST APIs</span><span class="tag">Maven</span></div></div><div class="skill-card"><div class="skill-card-title">⚛️ Frontend</div><div class="skill-tags"><span class="tag accent">React</span><span class="tag">JavaScript</span><span class="tag">HTML5/CSS3</span><span class="tag">Axios</span></div></div><div class="skill-card"><div class="skill-card-title">🗄️ Data & Storage</div><div class="skill-tags"><span class="tag accent">MongoDB</span><span class="tag">SQL</span><span class="tag">Spring Data</span></div></div><div class="skill-card"><div class="skill-card-title">🐳 DevOps</div><div class="skill-tags"><span class="tag accent">Docker</span><span class="tag">Docker Compose</span><span class="tag">Git/GitHub</span></div></div></div>
+  <div class="skills-grid"><div class="skill-card"><div class="skill-card-title">☕ Backend</div><div class="skill-tags"><span class="tag accent">Java</span><span class="tag accent">Spring Boot</span><span class="tag">Spring MVC</span><span class="tag">REST APIs</span><span class="tag">Maven</span><span class="tag accent">Python</span><span class="tag accent">FastAPI</span></div></div><div class="skill-card"><div class="skill-card-title">⚛️ Frontend</div><div class="skill-tags"><span class="tag accent">React</span><span class="tag">JavaScript</span><span class="tag">HTML5/CSS3</span><span class="tag">Axios</span></div></div><div class="skill-card"><div class="skill-card-title">🗄️ Data & Storage</div><div class="skill-tags"><span class="tag accent">MongoDB</span><span class="tag">SQL</span><span class="tag">Spring Data</span></div></div><div class="skill-card"><div class="skill-card-title">🐳 DevOps & Tools</div><div class="skill-tags"><span class="tag accent">Docker</span><span class="tag">Docker Compose</span><span class="tag">Git/GitHub</span><span class="tag">Pydantic</span></div></div><div class="skill-card"><div class="skill-card-title">🔬 Systems & Algorithms</div><div class="skill-tags"><span class="tag accent">System Simulation</span><span class="tag accent">Optimization Algorithms</span><span class="tag">Smart Routing</span><span class="tag">Testing</span></div></div></div>
 </section>
 <div class="divider"></div>
 
 <section id="projects">
   <p class="section-label">// 03 — git log --stat</p>
   <h2><span class="hash">#</span>Projects</h2>
-  <div class="project-card"><div class="project-header"><div><div class="project-name">Study Hub</div><div class="project-subtitle">Full Stack Web Application</div><div class="project-badges"><span class="badge live">● LIVE DEMO BELOW</span><span class="badge">Public</span></div></div></div><p class="project-desc">A full-stack student Q&amp;A and academic management platform: post questions, vote answers, track grades. Built with Spring Boot REST API, MongoDB, React, Docker Compose. RESTful API design, MongoDB document modelling, React component architecture.</p><div class="project-tech"><span class="tag accent">Java 17</span><span class="tag accent">Spring Boot</span><span class="tag">React</span><span class="tag">MongoDB</span><span class="tag">Docker</span><span class="tag">REST API</span></div></div>
+  <div class="project-card"><div class="project-header"><div><div class="project-name">Study Hub</div><div class="project-subtitle">Full Stack Web Application</div><div class="project-badges"><span class="badge live">● LIVE DEMO BELOW</span><span class="badge">Public</span></div></div></div><p class="project-desc">A full-stack student Q&amp;A and academic management platform: post questions, vote answers, track grades. Built with Spring Boot REST API, MongoDB, React, Docker Compose. RESTful API design, MongoDB document modelling, React component architecture.</p><div class="project-tech"><span class="tag accent">Java 17</span><span class="tag accent">Spring Boot</span><span class="tag">React</span><span class="tag">MongoDB</span><span class="tag">Docker</span><span class="tag">REST API</span></div></div><div class="project-card"><div class="project-header"><div><div class="project-name">Off Grid Mesh Optimizer</div><div class="project-subtitle">Smart Grid Simulation & Optimization</div><div class="project-badges"><span class="badge live">● LIVE DEMO BELOW</span><span class="badge">GitHub</span></div></div></div><p class="project-desc">A smart grid simulation system for off-grid solar-powered communities. Simulates energy distribution across a mesh network of solar nodes with battery storage. Features intelligent power routing algorithms, dynamic sun intensity simulation, and comprehensive error handling. Demonstrates system design, optimization algorithms, and real-time simulation.</p><div class="project-tech"><span class="tag accent">Python 3.9+</span><span class="tag accent">FastAPI</span><span class="tag">Pydantic</span><span class="tag">System Simulation</span><span class="tag">Optimization</span><span class="tag">React (Planned)</span></div></div>
 </section>
 <div class="divider"></div>
 
-<div id="sandbox"><div class="sandbox-inner"><div class="sandbox-header"><p class="section-label">// 04 — interactive demos</p><h2><span class="hash">#</span>Live Project Sandbox</h2></div><div class="sandbox-tabs"><button class="sandbox-tab active" onclick="switchTab('studyhub')">📚 Study Hub Q&amp;A</button><button class="sandbox-tab" onclick="switchTab('api')">🔌 API Explorer</button><button class="sandbox-tab" onclick="switchTab('grades')">📊 Grade Calculator</button></div><div id="pane-studyhub" class="sandbox-pane active"><div class="demo-grid"><div><div class="demo-panel"><div class="demo-panel-title">❓ Questions Feed</div><div id="questions-list"></div></div></div><div><div class="demo-panel"><div class="demo-panel-title">✏️ Post a Question</div><div class="demo-form"><input class="demo-input" id="q-title-input" placeholder="Question title..." /><select class="demo-select" id="q-subject"><option value="">Select subject...</option><option>Computer Science</option><option>Mathematics</option><option>Physics</option><option>Algorithms</option></select><textarea class="demo-input" id="q-body-input" rows="2" placeholder="Describe..."></textarea><button class="demo-submit" onclick="postQuestion()">POST /api/questions</button></div></div><div class="demo-panel" id="answer-panel" style="display:none"><div class="demo-panel-title">💬 Answers</div><div id="answers-list"></div><div class="demo-form"><input class="demo-input" id="ans-input" placeholder="Write an answer..." /><button class="demo-submit" onclick="postAnswer()">POST /api/answers</button></div></div></div></div></div><div id="pane-api" class="sandbox-pane"><div style="margin-bottom:1.5rem"><div style="display:flex;gap:8px;flex-wrap:wrap"><button class="vote-btn" onclick="setEndpoint('GET','/api/questions')">GET /questions</button><button class="vote-btn" onclick="setEndpoint('POST','/api/questions')">POST /questions</button><button class="vote-btn" onclick="setEndpoint('GET','/api/users/me/grades')">GET /grades</button></div></div><div class="api-row"><span id="method-display" class="method-pill">GET</span><input class="api-path" id="api-path" value="/api/questions" /><button class="send-btn" onclick="callApi()">Send ↗</button></div><div class="response-box" id="api-response"><span style="color:var(--dim)">// Hit "Send" to simulate API call...</span></div></div><div id="pane-grades" class="sandbox-pane"><div class="grade-row header"><span>Subject</span><span>Mark (%)</span><span>Credits</span><span></span></div><div id="grade-rows"></div><button class="add-row-btn" onclick="addGradeRow()">+ Add Subject</button><div class="gpa-display"><div><div class="gpa-num" id="gpa-num">0.0</div><div class="gpa-label">Weighted Average</div></div><div><div class="grade-letter" id="grade-letter">–</div><div class="gpa-label">Grade</div></div></div></div></div></div>
+<div id="sandbox"><div class="sandbox-inner"><div class="sandbox-header"><p class="section-label">// 04 — interactive demos</p><h2><span class="hash">#</span>Live Project Sandbox</h2></div><div class="sandbox-tabs"><button class="sandbox-tab active" onclick="switchTab('studyhub')">📚 Study Hub Q&amp;A</button><button class="sandbox-tab" onclick="switchTab('api')">🔌 API Explorer</button><button class="sandbox-tab" onclick="switchTab('grades')">📊 Grade Calculator</button><button class="sandbox-tab" onclick="switchTab('meshopt')">☀️ Mesh Optimizer</button></div>
+
+<div id="pane-studyhub" class="sandbox-pane active"><div class="demo-grid"><div><div class="demo-panel"><div class="demo-panel-title">❓ Questions Feed</div><div id="questions-list"></div></div></div><div><div class="demo-panel"><div class="demo-panel-title">✏️ Post a Question</div><div class="demo-form"><input class="demo-input" id="q-title-input" placeholder="Question title..." /><select class="demo-select" id="q-subject"><option value="">Select subject...</option><option>Computer Science</option><option>Mathematics</option><option>Physics</option><option>Algorithms</option></select><textarea class="demo-input" id="q-body-input" rows="2" placeholder="Describe..."></textarea><button class="demo-submit" onclick="postQuestion()">POST /api/questions</button></div></div><div class="demo-panel" id="answer-panel" style="display:none"><div class="demo-panel-title">💬 Answers</div><div id="answers-list"></div><div class="demo-form"><input class="demo-input" id="ans-input" placeholder="Write an answer..." /><button class="demo-submit" onclick="postAnswer()">POST /api/answers</button></div></div></div></div></div>
+
+<div id="pane-api" class="sandbox-pane"><div style="margin-bottom:1.5rem"><div style="display:flex;gap:8px;flex-wrap:wrap"><button class="vote-btn" onclick="setEndpoint('GET','/api/questions')">GET /questions</button><button class="vote-btn" onclick="setEndpoint('POST','/api/questions')">POST /questions</button><button class="vote-btn" onclick="setEndpoint('GET','/api/users/me/grades')">GET /grades</button></div></div><div class="api-row"><span id="method-display" class="method-pill">GET</span><input class="api-path" id="api-path" value="/api/questions" /><button class="send-btn" onclick="callApi()">Send ↗</button></div><div class="response-box" id="api-response"><span style="color:var(--dim)">// Hit "Send" to simulate API call...</span></div></div>
+
+<div id="pane-grades" class="sandbox-pane"><div class="grade-row header"><span>Subject</span><span>Mark (%)</span><span>Credits</span><span></span></div><div id="grade-rows"></div><button class="add-row-btn" onclick="addGradeRow()">+ Add Subject</button><div class="gpa-display"><div><div class="gpa-num" id="gpa-num">0.0</div><div class="gpa-label">Weighted Average</div></div><div><div class="grade-letter" id="grade-letter">–</div><div class="gpa-label">Grade</div></div></div></div>
+
+<div id="pane-meshopt" class="sandbox-pane"><div class="demo-grid"><div><div class="demo-panel"><div class="demo-panel-title">⚡ Simulation Progress</div><div style="text-align:center;padding:1.5rem"><div style="font-size:36px;font-weight:700;color:var(--accent);font-family:var(--mono);margin-bottom:0.5rem">Hour <span id="mesh-hour">0</span> / <span id="mesh-duration">24</span></div><div style="margin:1.5rem 0"><button class="demo-submit" onclick="runMeshOptHour()" style="margin-right:0.5rem;background:var(--accent3)">▶ RUN HOUR</button><button class="vote-btn" onclick="resetMeshOptSim()">⟳ RESET</button></div></div></div><div class="demo-panel"><div class="demo-panel-title">📊 Network Stats</div><div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-bottom:1rem"><div><div style="font-family:var(--mono);font-size:10px;color:var(--muted);text-transform:uppercase;letter-spacing:0.06em;margin-bottom:0.5rem">AVG BATTERY</div><div style="font-size:24px;font-weight:700;color:var(--accent);font-family:var(--mono)"><span id="mesh-avg">0</span>%</div></div><div><div style="font-family:var(--mono);font-size:10px;color:var(--muted);text-transform:uppercase;letter-spacing:0.06em;margin-bottom:0.5rem">TOTAL GEN</div><div style="font-size:24px;font-weight:700;color:var(--accent2);font-family:var(--mono)"><span id="mesh-gen">0</span>W</div></div></div><div><div style="font-family:var(--mono);font-size:10px;color:var(--muted);text-transform:uppercase;letter-spacing:0.06em;margin-bottom:0.5rem">TOTAL LOAD</div><div style="font-size:24px;font-weight:700;color:var(--accent);font-family:var(--mono)"><span id="mesh-load">0</span>W</div></div></div></div><div class="demo-panel"><div class="demo-panel-title">⚙️ Configuration</div><div style="display:flex;flex-direction:column;gap:1rem"><div><label style="font-family:var(--mono);font-size:12px;color:var(--text);display:flex;justify-content:space-between;margin-bottom:0.5rem"><span>Number of Nodes</span><span style="color:var(--accent)" id="node-count">6</span></label><input type="range" min="3" max="12" value="6" id="node-slider" onchange="updateNodeCount(this.value)" style="width:100%;cursor:pointer;accent-color:var(--accent)"></div><div><label style="font-family:var(--mono);font-size:12px;color:var(--text);display:flex;justify-content:space-between;margin-bottom:0.5rem"><span>Duration</span><span style="color:var(--accent)" id="duration-display">24h</span></label><input type="range" min="6" max="48" value="24" id="duration-slider" onchange="updateDuration(this.value)" style="width:100%;cursor:pointer;accent-color:var(--accent)"></div><div><label style="font-family:var(--mono);font-size:12px;color:var(--text);display:flex;justify-content:space-between;margin-bottom:0.5rem"><span>Conservation Target</span><span style="color:var(--accent)" id="target-display">40%</span></label><input type="range" min="20" max="80" value="40" id="target-slider" onchange="updateTarget(this.value)" style="width:100%;cursor:pointer;accent-color:var(--accent)"></div><div><label style="font-family:var(--mono);font-size:12px;color:var(--text);display:flex;justify-content:space-between;margin-bottom:0.5rem"><span>Sun Intensity</span><span style="color:var(--accent)" id="sun-display">80%</span></label><input type="range" min="10" max="100" value="80" id="sun-slider" onchange="updateSun(this.value)" style="width:100%;cursor:pointer;accent-color:var(--accent)"></div><button class="demo-submit" onclick="startMeshOptSim()" style="width:100%;background:var(--accent3);border:none;margin-top:1rem">▶ AUTO RUN ALL</button></div></div></div><div><div class="demo-panel"><div class="demo-panel-title">🏠 Nodes Status</div><div id="mesh-grid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(100px,1fr));gap:8px;margin-bottom:1rem"></div></div><div class="demo-panel"><div class="demo-panel-title">📋 Simulation Log</div><div class="response-box" id="mesh-log" style="height:240px"><span style="color:var(--dim)">// Simulation log will appear here...</span></div></div></div></div></div>
+
+</div></div>
 <div class="divider"></div>
 
 <section id="contact">
@@ -442,7 +457,7 @@
   <h2><span class="hash">#</span>Get In Touch</h2>
   <div class="contact-grid"><div><p>I'm looking for a full-time Full Stack Developer role. If you're hiring or just want to connect — reach out!</p><div class="social-links"><a href="https://www.linkedin.com/in/onalerona-mathe-403004323" target="_blank" class="social-link">🔗 linkedin.com/in/onalerona-mathe</a><a href="https://github.com/Onaleronamathe-txt" target="_blank" class="social-link">🐙 github.com/onalerona</a><a href="mailto:onaleronamathe60@gmail.com" class="social-link">✉️ onaleronamathe60@gmail.com</a></div></div><div><div class="terminal-card"><div class="terminal-header"><span class="dot dot-r"></span><span class="dot dot-y"></span><span class="dot dot-g"></span><span class="terminal-filename">sendMessage.ts</span></div><div style="padding:1.25rem"><div class="contact-form"><div class="form-row"><input class="form-input" placeholder="Name" /></div><input class="form-input" placeholder="Email" type="email" /><input class="form-input" placeholder="Subject" /><textarea class="form-textarea" placeholder="Message..."></textarea><button class="form-submit" id="send-btn" onclick="sendEmail()">Send Message</button></div></div></div></div></div>
 </section>
-<footer><p>Built with ❤️ by <span>Onalerona Mathe</span> · Java · Spring Boot · React · MongoDB</p><p>© 2025 Onalerona Mathe</p></footer>
+<footer><p>Built with ❤️ by <span>Onalerona Mathe</span> · Java · Python · Spring Boot · FastAPI · React · MongoDB</p><p>© 2025 Onalerona Mathe</p></footer>
 <div class="toast" id="toast"></div>
 <script>
 let questions = [{ id: 1, title: "How does Big O notation work?", subject: "Algorithms", votes: 12, answers: [{ text: "For nested loops multiply complexities: O(n²)", accepted: true }] }, { id: 2, title: "Stack vs Queue difference?", subject: "Data Structures", votes: 8, answers: [{ text: "Stack LIFO, Queue FIFO", accepted: false }] }];
@@ -457,7 +472,7 @@ function callApi(){ const path=document.getElementById('api-path').value; const 
 let gradeRows=[{subject:'Algorithms',mark:'78',credits:'4'},{subject:'Data Structures',mark:'85',credits:'4'}];
 function renderGradeRows(){ const c=document.getElementById('grade-rows'); c.innerHTML=gradeRows.map((r,i)=>`<div class="grade-row"><input class="demo-input" value="${r.subject}" onchange="gradeRows[${i}].subject=this.value;calcGPA()"/><input class="demo-input" type="number" value="${r.mark}" onchange="gradeRows[${i}].mark=this.value;calcGPA()"/><input class="demo-input" type="number" value="${r.credits}" onchange="gradeRows[${i}].credits=this.value;calcGPA()"/><button class="del-btn" onclick="gradeRows.splice(${i},1);renderGradeRows();calcGPA()">✕</button></div>`).join(''); calcGPA(); }
 function addGradeRow(){ gradeRows.push({subject:'',mark:'',credits:'3'}); renderGradeRows(); }
-function calcGPA(){ let total=0,cred=0; gradeRows.forEach(r=>{ let m=parseFloat(r.mark),c=parseFloat(r.credits); if(!isNaN(m)&&!isNaN(c)&&c>0){ total+=m*c; cred+=c; } }); let avg=cred>0?total/cred:0; document.getElementById('gpa-num').textContent=avg.toFixed(1); let letter='F'; if(avg>=75) letter='D'; if(avg>=70) letter='C'; if(avg>=60) letter='B'; if(avg>=75) letter='D'; if(avg>=80) letter='D+'; if(avg>=90) letter='A+'; document.getElementById('grade-letter').textContent=letter; }
+function calcGPA(){ let total=0,cred=0; gradeRows.forEach(r=>{ let m=parseFloat(r.mark),c=parseFloat(r.credits); if(!isNaN(m)&&!isNaN(c)&&c>0){ total+=m*c; cred+=c; } }); let avg=cred>0?total/cred:0; document.getElementById('gpa-num').textContent=avg.toFixed(1); let letter='F'; if(avg>=50) letter='F'; if(avg>=60) letter='D'; if(avg>=70) letter='C'; if(avg>=80) letter='B'; if(avg>=90) letter='A'; document.getElementById('grade-letter').textContent=letter; }
 function switchTab(id){ document.querySelectorAll('.sandbox-tab').forEach(t=>t.classList.remove('active')); document.querySelectorAll('.sandbox-pane').forEach(p=>p.classList.remove('active')); event.target.closest('.sandbox-tab').classList.add('active'); document.getElementById('pane-'+id).classList.add('active'); }
 function showToast(msg){ const t=document.getElementById('toast'); t.textContent=msg; t.classList.add('show'); setTimeout(()=>t.classList.remove('show'),3000); }
 function sendEmail() {
@@ -494,7 +509,161 @@ function sendEmail() {
     btn.disabled = false;
   });
 }
-renderQuestions(); renderGradeRows();
+
+// Off Grid Mesh Optimizer Simulation
+let meshOptConfig = {
+  nodeCount: 6,
+  duration: 24,
+  conservationTarget: 40,
+  sunIntensity: 0.8,
+  currentHour: 0,
+  isRunning: false
+};
+
+let meshOptNodes = [];
+let meshOptLogs = [];
+
+function initMeshOptNodes(count) {
+  meshOptNodes = [];
+  const letters = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ';
+  for(let i = 0; i < count; i++) {
+    meshOptNodes.push({
+      id: letters[i],
+      battery: 30 + Math.random() * 60,
+      demand: 8 + Math.random() * 12,
+      solarGen: 15 + Math.random() * 20,
+      devices: Math.floor(1 + Math.random() * 8),
+      status: 'healthy'
+    });
+  }
+}
+
+function renderMeshOptNodes() {
+  const grid = document.getElementById('mesh-grid');
+  grid.innerHTML = meshOptNodes.map(node => {
+    let color = 'var(--accent)';
+    if(node.battery < 25) color = 'var(--red)';
+    else if(node.battery < 50) color = 'var(--yellow)';
+    return `<div style="background:var(--bg);border:1px solid ${color};border-radius:6px;padding:0.75rem;text-align:center">
+      <div style="font-family:var(--mono);font-size:12px;color:${color};font-weight:600">● Shack_${node.id}</div>
+      <div style="font-family:var(--mono);font-size:18px;font-weight:700;color:${color};margin:0.5rem 0">${node.battery.toFixed(0)}%</div>
+      <div style="font-family:var(--mono);font-size:10px;color:var(--muted)">⚙ ${node.devices} devices</div>
+    </div>`;
+  }).join('');
+}
+
+function updateMeshOptStats() {
+  const avgBattery = meshOptNodes.reduce((a,b) => a + b.battery, 0) / meshOptNodes.length;
+  const totalGen = meshOptNodes.reduce((a,b) => a + b.solarGen, 0);
+  const totalLoad = meshOptNodes.reduce((a,b) => a + b.demand, 0);
+  
+  document.getElementById('mesh-avg').textContent = avgBattery.toFixed(0);
+  document.getElementById('mesh-gen').textContent = totalGen.toFixed(0);
+  document.getElementById('mesh-load').textContent = totalLoad.toFixed(0);
+}
+
+function addMeshOptLog(msg) {
+  meshOptLogs.push(msg);
+  const logBox = document.getElementById('mesh-log');
+  logBox.innerHTML = meshOptLogs.slice(-6).map(l => `<div>${l}</div>`).join('');
+  logBox.scrollTop = logBox.scrollHeight;
+}
+
+function runMeshOptHour() {
+  meshOptConfig.currentHour++;
+  document.getElementById('mesh-hour').textContent = meshOptConfig.currentHour;
+  
+  const sunVar = meshOptConfig.sunIntensity * (0.7 + Math.random() * 0.6);
+  addMeshOptLog(`<span style="color:var(--accent)">--- Hour ${meshOptConfig.currentHour} (Sun: ${(sunVar*100).toFixed(0)}%) ---</span>`);
+  
+  meshOptNodes.forEach(node => {
+    const genPower = node.solarGen * sunVar;
+    const netPower = genPower - node.demand;
+    node.battery = Math.max(0, Math.min(100, node.battery + (netPower / 100)));
+    
+    if(node.battery < 20) node.status = 'critical';
+    else if(node.battery < 50) node.status = 'warning';
+    else node.status = 'healthy';
+  });
+  
+  // Smart mesh routing
+  const avgBat = meshOptNodes.reduce((a,b) => a + b.battery, 0) / meshOptNodes.length;
+  const target = meshOptConfig.conservationTarget;
+  const lowNodes = meshOptNodes.filter(n => n.battery < target - 10).sort((a,b) => a.battery - b.battery);
+  const highNodes = meshOptNodes.filter(n => n.battery > target + 15).sort((a,b) => b.battery - a.battery);
+  
+  if(lowNodes.length > 0 && highNodes.length > 0) {
+    const lowNode = lowNodes[0];
+    const highNode = highNodes[0];
+    const transfer = Math.min(6, (highNode.battery - lowNode.battery) / 3);
+    if(transfer > 0) {
+      highNode.battery -= transfer;
+      lowNode.battery += transfer;
+      addMeshOptLog(`<span style="color:var(--accent2)">⚡ Transfer: ${transfer.toFixed(1)}W (${highNode.id}→${lowNode.id})</span>`);
+    }
+  }
+  
+  renderMeshOptNodes();
+  updateMeshOptStats();
+}
+
+function startMeshOptSim() {
+  if(meshOptConfig.isRunning) return;
+  meshOptConfig.isRunning = true;
+  
+  const interval = setInterval(() => {
+    runMeshOptHour();
+    if(meshOptConfig.currentHour >= meshOptConfig.duration) {
+      clearInterval(interval);
+      meshOptConfig.isRunning = false;
+      addMeshOptLog(`<span style="color:var(--accent)">✓ Simulation complete</span>`);
+      showToast('✓ Simulation finished');
+    }
+  }, 500);
+}
+
+function resetMeshOptSim() {
+  meshOptConfig.currentHour = 0;
+  meshOptConfig.isRunning = false;
+  meshOptLogs = [];
+  initMeshOptNodes(meshOptConfig.nodeCount);
+  document.getElementById('mesh-hour').textContent = '0';
+  renderMeshOptNodes();
+  updateMeshOptStats();
+  document.getElementById('mesh-log').innerHTML = '<span style="color:var(--dim)">// Simulation ready...</span>';
+  showToast('✓ Simulation reset');
+}
+
+function updateNodeCount(val) {
+  meshOptConfig.nodeCount = parseInt(val);
+  document.getElementById('node-count').textContent = val;
+  if(!meshOptConfig.isRunning) {
+    initMeshOptNodes(meshOptConfig.nodeCount);
+    renderMeshOptNodes();
+    updateMeshOptStats();
+  }
+}
+
+function updateDuration(val) {
+  meshOptConfig.duration = parseInt(val);
+  document.getElementById('duration-display').textContent = val + 'h';
+}
+
+function updateTarget(val) {
+  meshOptConfig.conservationTarget = parseInt(val);
+  document.getElementById('target-display').textContent = val + '%';
+}
+
+function updateSun(val) {
+  meshOptConfig.sunIntensity = parseInt(val) / 100;
+  document.getElementById('sun-display').textContent = val + '%';
+}
+
+renderQuestions();
+renderGradeRows();
+initMeshOptNodes(6);
+renderMeshOptNodes();
+updateMeshOptStats();
 </script>
 </body>
 </html>
